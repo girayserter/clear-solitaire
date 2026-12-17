@@ -1,4 +1,3 @@
-﻿# Solitaire: Clear & Classic
+# clear-solitaire
 
-Public pages (privacy policy) for the Solitaire: Clear & Classic app, served by GitHub Pages.
-
+Moved to https://buvoapps.github.io/solitaire/ (repo buvoapps/buvoapps.github.io). Pages here only redirect.
